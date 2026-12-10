@@ -15,7 +15,7 @@
     "@kyvg/vue3-notification": "^3.4.2",
     "pinia": "^3.0.4",
     "vue": "^3.5.27",
-    "vue-i18n": "^11.2.8"
+    "vue-i18n": "^11.4.26"
   },
   "devDependencies": {
     "@rushstack/eslint-patch": "^1.15.0",
